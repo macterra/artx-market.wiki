@@ -1,0 +1,1 @@
+An asset is a file containing a piece of digital art such as an image, an animation, or an audio file.
