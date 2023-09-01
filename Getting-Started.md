@@ -6,6 +6,10 @@ When you are logged in the first time you will want to visit the [[Profile Edito
 
 # Upload an asset
 
+# Set your pfp
+
+# Create a collection
+
 # Mint a token
 
 # List an edition
