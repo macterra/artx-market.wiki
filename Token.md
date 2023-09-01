@@ -1,0 +1,1 @@
+A token is created by [minting](Minting) an [asset](Asset). A token may have 1-100 [editions](Edition) which can be separately owned and traded.
