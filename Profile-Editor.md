@@ -2,6 +2,8 @@ Access the Profile Editor by going to your [[Profile]] page and pressing the "Ed
 
 ![image](https://github.com/macterra/artx-market/assets/434644/638d4119-6060-4213-8515-652a402aa2df)
 
+You can change your name, create collections, add links to your profile on other sites, set your lightning address to receive funds, and add credits here.
+
 # Name
 
 ![image](https://github.com/macterra/artx-market/assets/434644/bb35255d-c4c2-404a-a1ae-fb1504e51b7f)
