@@ -8,11 +8,11 @@ The Login button is on the top right, next to Help
 
 ![image](https://github.com/macterra/artx-market/assets/434644/7f544ef9-4212-4678-9e37-eca95216028e)
 
-Don't scan the QR code. Click on it. (Yes this is confusing, we have logged an [issue](https://github.com/macterra/artx-market/issues/60) to fix it).
+Don't scan the QR code. Click on it. (Yes, this is confusing; we have logged an [issue](https://github.com/macterra/artx-market/issues/60) to fix it).
 
 ![image](https://github.com/macterra/artx-market/assets/434644/ddff30f7-e810-4b60-89f4-b635bf1ad70e)
 
-The first time you login with Alby, you will need to Connect and Authenticate. Click on the QR code to bring up each dialog.
+The first time you log in with Alby, you will need to Connect and Login. Click on the QR code to bring up each dialog.
 
 ![image](https://github.com/macterra/artx-market/assets/434644/da9d2a9b-63c3-4a82-a45c-e4726c856f1a)
 
