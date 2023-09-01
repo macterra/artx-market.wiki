@@ -1,4 +1,6 @@
-https://getalby.com/
+# Install Alby
+
+Install the browser extension by going to >> https://getalby.com/
 
 # Logging in with Alby
 
