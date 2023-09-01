@@ -1,5 +1,9 @@
 # Frequently Asked Questions (FAQ)
 
+## How to change your name
+
+You can change your name anytime with the [[Profile Editor]].
+
 ## How to upload assets
 
 ## How to create a new collection
