@@ -1,0 +1,1 @@
+Credits are used to upload and mint assets. 
