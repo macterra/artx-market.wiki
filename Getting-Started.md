@@ -6,7 +6,11 @@ When you are logged in the first time you will want to visit the [[Profile Edito
 
 # Upload an asset
 
+Go to your [[Profile View]], select a [[collection]] to go to the [[Collection View]], the press the upload button.
+
 # Set your pfp
+
+You can set your profile pic to any asset you upload, or any edition you collect. Go to the [[Asset View]], select the Pfp tab, then press the Set Profile Pic button.
 
 # Create a collection
 
