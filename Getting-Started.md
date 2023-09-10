@@ -14,9 +14,11 @@ You can set your profile pic to any asset you upload, or any edition you collect
 
 # Create a collection
 
-First go to the [[Profile Editor]] then select the Collections tab. When you add a new collection you can set its name, and a default title for assets that are uploaded into the collection. The `%N%` in the default title will be replaced by a unique number.
+First go to the [[Profile Editor]] then select the Collections tab. When you add a new collection, you can set its name, and a default title for assets that are uploaded into the collection. A unique number will replace the `%N%` in the default title.
 
 # Mint a token
+
+A [[token]] is created by [[minting]] an [[asset]]. Make sure the asset has the right title and collection because you won't be able to edit those after turning it into a token. Tokens are visible to other users, but assets are not. Tokens are created with 1-100 editions, and each edition can be separately owned, bought, and sold. For example, if a token has 10 editions, you might want to buy (collect) edition 2 of 10. 
 
 # List an edition
 
