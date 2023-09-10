@@ -28,3 +28,4 @@ If you set the price to 0 then the edition will be delisted (not for sale).
 
 # Buy an edition
 
+To purchase an edition you will need to have sufficient [[sats]] in your lightning wallet. (Credits are used for uploading and [[minting]] but cannot be used for buying an edition.) To buy an edition, go to the Buy/Sell tab on the [[Asset View]] and press the Buy button next to the edition you wish to purchase. Click on the QR code to bring up your lightning wallet, then review and confirm the transaction. Wait until the funds are received (usually just a few seconds), then dismiss the popup. The edition will move from the Buy section to the Sell section, initially with a price of 0 (delisted). The edition's token will now show up in your Collected tab on your [[Profile View]].
