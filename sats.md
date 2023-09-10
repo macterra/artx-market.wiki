@@ -1,0 +1,1 @@
+Sats are the native currency on the Bitcoin/Lightning network that powers the ArtX Market. There are 100,000,000 sats in one Bitcoin. All prices on the ArtX market are set in sats. 
