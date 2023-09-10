@@ -14,6 +14,8 @@ You can set your profile pic to any asset you upload, or any edition you collect
 
 # Create a collection
 
+First go to the [[Profile Editor]] then select the Collections tab. When you add a new collection you can set its name, and a default title for assets that are uploaded into the collection. The `%N%` in the default title will be replaced by a unique number.
+
 # Mint a token
 
 # List an edition
