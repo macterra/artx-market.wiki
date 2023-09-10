@@ -22,5 +22,9 @@ A [[token]] is created by [[minting]] an [[asset]]. Make sure the asset has the 
 
 # List an edition
 
+If you own an edition, you can put it up for sale by assigning a price in [[sats]]. When you mint a token you will initially own all the editions. Go to the Buy/Sell tab on the [[Asset View]], set the price, and save it. When it is listed, it will have a ✔ in the listed column.
+
+If you set the price to 0 then the edition will be delisted (not for sale).
+
 # Buy an edition
 
