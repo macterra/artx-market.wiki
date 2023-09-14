@@ -19,3 +19,11 @@ The first time you log in with Alby, you will need to Connect and Login. Click o
 ![image](https://github.com/macterra/artx-market/assets/434644/e6b4e9ca-6480-4cb8-9788-d8ead3b6d706)
 
 After that, you will just have to click on the QR code to login, no more dialogs.
+
+# Lightning Address
+
+To receive [[sats]], get your lightning address from your Alby [web account](https://getalby.com/node).
+
+![image](https://github.com/macterra/artx-market/assets/434644/7401d209-dba2-494d-9b11-eb914e468d90)
+
+
