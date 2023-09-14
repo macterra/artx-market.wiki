@@ -26,4 +26,7 @@ To receive [[sats]], get your lightning address from your Alby [web account](htt
 
 ![image](https://github.com/macterra/artx-market/assets/434644/7401d209-dba2-494d-9b11-eb914e468d90)
 
+Go to the [[Profile Editor]] and save your lightning address. If it is valid, you will be able to test it by sending yourself 10 sats.
+
+![image](https://github.com/macterra/artx-market/assets/434644/7b9460ad-1f32-4578-bcb8-19bc73a103fb)
 
