@@ -1,4 +1,4 @@
-Elevate Your Digital Art Experience with ArtX Market.
+Elevate Your Digital Art Experience with [ArtX Market](https://artx.market).
 
 Welcome to ArtX Market, the premier destination for digital artists and collectors alike. Here, creativity knows no bounds. We've created a vibrant ecosystem where artists can showcase their masterpieces in curated galleries, and collectors can discover, buy, and trade exceptional pieces of digital art.
 
