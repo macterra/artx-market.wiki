@@ -12,6 +12,6 @@ Welcome to ArtX Market, the premier destination for digital artists and collecto
 - Secure Transactions: Our blockchain technology ensures that ownership and provenance are indisputable.
 - Diversify Your Portfolio: With a range of styles and mediums, find pieces that resonate with you and add value to your collection.
 
-ArtX Market is more than a platform; it's a community driven by passion, talent, and the thrill of discovery. Join us today and be a part of the future of digital art.
+At ArtX Market, we're breaking down barriers and democratizing the world of digital art. Our platform is fully open-source, giving you the freedom to customize your experience and even contribute to our evolving ecosystem. What sets us further apart is our foundation on Bitcoin and the Lightning Network (BTC/LN), ensuring not only the utmost security but also efficient, low-cost transactions. By melding cutting-edge technology with a love for art, we offer an unparalleled experience for artists and collectors. With ArtX Market, you're not just participating in a marketplace; you're joining a community committed to elevating digital art and promoting secure, transparent trade.
 
 First time here? See [[Getting Started]].
