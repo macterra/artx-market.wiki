@@ -1,3 +1,5 @@
+Alby is a Bitcoin [[Lightning wallet]] that works well with https://artx.market when using a web browser on a computer or laptop.
+
 # Install Alby
 
 Install the browser extension by going to >> https://getalby.com/
