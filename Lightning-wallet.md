@@ -6,3 +6,5 @@ Tested and recommended lightning wallets:
 
 Mobile device wallets can be used when accessing https://artx.market with a computer web browser by scanning the QR codes on the page with your phone.
 
+For a more complete list, see the [wallets that support LUD 04](https://github.com/lnurl/luds#lnurl-documents) (Auth base spec).
+
