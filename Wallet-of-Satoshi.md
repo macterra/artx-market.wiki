@@ -1,4 +1,4 @@
-[Wallet of Satoshi](https://www.walletofsatoshi.com/) is a very simple Bitcoin Lightning wallet for mobile devices.
+[Wallet of Satoshi](https://www.walletofsatoshi.com/) is a very simple Bitcoin [[Lightning wallet]] for mobile devices.
 
 Your lightning address @walletofsatoshi.com is available on the Receive screen, highlighted below:
 
