@@ -18,7 +18,7 @@ You can change your name, create collections, add links to your profile on other
 
 # Lightning
 
-![image](https://github.com/macterra/artx-market/assets/434644/52a15839-1ec0-4764-8440-4c27007ff583)
+![image](https://github.com/macterra/artx-market/assets/434644/7470d5a3-18f6-42f5-9b59-aa760f20d43e)
 
 # Credits
 
