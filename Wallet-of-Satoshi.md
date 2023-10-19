@@ -1,0 +1,1 @@
+[Wallet of Satoshi](https://www.walletofsatoshi.com/) is a very simple Bitcoin Lightning wallet for mobile devices.
